@@ -9,7 +9,7 @@ on:
         required: true
         default: seed
         type: choice
-        options: [seed, migrate, migrate-status, optimize, optimize-clear, setup, tick, log, legacy-ritm]
+        options: [seed, migrate, migrate-status, optimize, optimize-clear, setup, tick, log, legacy-ritm, report-services]
       environment:
         description: 'Prostředí'
         required: true
@@ -28,6 +28,19 @@ jobs:
           TOKEN: ${{ secrets.PAP_MAINTENANCE_TOKEN }}
           ACTION: ${{ inputs.action }}
         run: |
-          curl --fail-with-body -sS --max-time 300 -X POST -H "X-Maintenance-Token: $TOKEN" "$APP_URL/_maint/$ACTION"
-          echo
+          if [ "$ACTION" = "report-services" ]; then
+            # data jdou do soukromého artefaktu (1 den), ne do logu
+            curl --fail-with-body -sS --max-time 300 -X POST -H "X-Maintenance-Token: $TOKEN" "$APP_URL/_maint/$ACTION" -o report.json
+            echo "report.json: $(wc -c < report.json) B"
+          else
+            curl --fail-with-body -sS --max-time 300 -X POST -H "X-Maintenance-Token: $TOKEN" "$APP_URL/_maint/$ACTION"
+            echo
+          fi
           curl -sS "$APP_URL/_health"
+      - name: Uložit report
+        if: inputs.action == 'report-services'
+        uses: actions/upload-artifact@v4
+        with:
+          name: report-services
+          path: report.json
+          retention-days: 1

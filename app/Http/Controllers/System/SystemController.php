@@ -20,7 +20,7 @@ use Throwable;
  */
 class SystemController extends Controller
 {
-    private const ACTIONS = ['migrate', 'migrate-status', 'seed', 'optimize', 'optimize-clear', 'setup', 'tick', 'log', 'legacy-ritm'];
+    private const ACTIONS = ['migrate', 'migrate-status', 'seed', 'optimize', 'optimize-clear', 'setup', 'tick', 'log', 'legacy-ritm', 'report-services'];
 
     public function cron(string $token): JsonResponse
     {
@@ -57,6 +57,7 @@ class SystemController extends Controller
                 'setup' => $this->setup(),
                 'tick' => Artisan::call('pap:tick'),
                 'legacy-ritm' => Artisan::call('pap:legacy-ritm-stats'),
+                'report-services' => Artisan::call('pap:report-services'),
             };
         } catch (Throwable $e) {
             report($e);
