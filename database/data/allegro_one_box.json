@@ -1,0 +1,4986 @@
+[
+{
+"lp": 1,
+"code": "AL007SBI",
+"street": "Krakowska 146",
+"city": "Bestwina",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 2,
+"code": "AL039SB1",
+"street": "2001 maja 15",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 3,
+"code": "AL027SB1",
+"street": "Babiogórska 15",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 4,
+"code": "AL038SB1",
+"street": "Górska 18",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 5,
+"code": "AL025SB1",
+"street": "Ignacego Jana Paderewskiego 18",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 6,
+"code": "AL037SB1",
+"street": "Jesionowa 2",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 7,
+"code": "AL026SB1",
+"street": "Kazimierza Wielkiego 2",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 8,
+"code": "AL036SB1",
+"street": "Kozia 1",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 9,
+"code": "AL035SB1",
+"street": "Michałowicza 85",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 10,
+"code": "AL034SB1",
+"street": "Morskie Oko 6",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 11,
+"code": "AL040SB1",
+"street": "Poniatowskiego 2",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 12,
+"code": "AL033SB1",
+"street": "Wadowicka 20",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 13,
+"code": "AL031SB1",
+"street": "Złotych Kłosów 63",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 14,
+"code": "AL030SB1",
+"street": "Żywiecka 132",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 15,
+"code": "AL029SB1",
+"street": "Żywiecka 94",
+"city": "Bielsko-Biała",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 16,
+"code": "AL006SBL",
+"street": "Granitowa 24D",
+"city": "Bieruń",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 17,
+"code": "AL005SBL",
+"street": "Oświęcimska 401",
+"city": "Bieruń",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 18,
+"code": "AL010SBL",
+"street": "Staromłyńska 1",
+"city": "Bieruń",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 19,
+"code": "AL007SBL",
+"street": "Węglowa 91b",
+"city": "Bieruń",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 20,
+"code": "AL008SBL",
+"street": "Gaikowa 44",
+"city": "Bojszowy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 21,
+"code": "AL013SBL",
+"street": "Jedlińska 2",
+"city": "Bojszowy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 22,
+"code": "AL025SY1",
+"street": "Alojzego Felińskiego 2A",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 23,
+"code": "AL013SY1",
+"street": "Chorzowska 14",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 24,
+"code": "AL030SY1",
+"street": "Cicha 34A",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 25,
+"code": "AL006SY1",
+"street": "Daleka 28",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 26,
+"code": "AL009SY2",
+"street": "Francuska 21a",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 27,
+"code": "AL017SY1",
+"street": "Frenzla 26",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 28,
+"code": "AL021SY1",
+"street": "Gabriela Narutowicza 6",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 29,
+"code": "AL035SY1",
+"street": "Grzegorza Fitelberga 1",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 30,
+"code": "AL031SY1",
+"street": "Gustawa Morcinka 10",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 31,
+"code": "AL007SY2",
+"street": "Józefa Nickla 119",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 32,
+"code": "AL018SY1",
+"street": "Konstytucji 37",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 33,
+"code": "AL004SY1",
+"street": "Krzyżowa 22",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 34,
+"code": "AL037SY1",
+"street": "Królowej Jadwigi 7",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 35,
+"code": "AL028SY1",
+"street": "Orzegowska 15A",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 36,
+"code": "AL038SY1",
+"street": "Orzegowska 52b",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 37,
+"code": "AL036SY1",
+"street": "Piekarska 70",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 38,
+"code": "AL023SY1",
+"street": "pl. Kazimierza Kruczkowskiego 1",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 39,
+"code": "AL027SY1",
+"street": "Prusa 1",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 40,
+"code": "AL002SY1",
+"street": "Przemysłowa 13A",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 41,
+"code": "AL001SY1",
+"street": "Pułaskiego 77",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 42,
+"code": "AL026SY1",
+"street": "Reptowska 39C",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 43,
+"code": "AL005SY1",
+"street": "Skwer Zelwerowicza 2",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 44,
+"code": "AL020SY1",
+"street": "Stanisława Witczaka 176",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 45,
+"code": "AL010SY2",
+"street": "Stolarzowicka 7",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 46,
+"code": "AL016SY1",
+"street": "Strzelców Bytomskich 129",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 47,
+"code": "AL032SY1",
+"street": "Strzelców Bytomskich 2",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 48,
+"code": "AL033SY1",
+"street": "Strzelców Bytomskich 200",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 49,
+"code": "AL012SY1",
+"street": "Strzelców Bytomskich 250A",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 50,
+"code": "AL015SY1",
+"street": "Szymały 220A",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 51,
+"code": "AL034SY1",
+"street": "Tysiąclecia 43B",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 52,
+"code": "AL024SY1",
+"street": "ul. Strzelców Bytomskich 40",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 53,
+"code": "AL011SY1",
+"street": "Zabrzańska 30",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 54,
+"code": "AL022SY1",
+"street": "Zabrzańska 70/Bałtycka",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 55,
+"code": "AL029SY1",
+"street": "Zygmunta Rostkowskiego 5",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 56,
+"code": "AL014SY1",
+"street": "Łużycka 7",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 57,
+"code": "AL019SY1",
+"street": "Świętochłowicka 5",
+"city": "Bytom",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 58,
+"code": "AL022SBE",
+"street": "1 maja 0120",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 59,
+"code": "AL008SBE",
+"street": "Barlickiego 16",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 60,
+"code": "AL009SBE",
+"street": "Dąbrowska 1",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 61,
+"code": "AL019SBE",
+"street": "Jadwigi Migowej 1",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 62,
+"code": "AL023SBE",
+"street": "Małachowskiego 64",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 63,
+"code": "AL029SBE",
+"street": "Modrzejowska 27",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 64,
+"code": "AL012SBE",
+"street": "Narutowicza 3a",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 65,
+"code": "AL017SBE",
+"street": "Piłsudskiego",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 66,
+"code": "AL006SBE",
+"street": "Siemońska 11",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 67,
+"code": "AL020SBE",
+"street": "Szkolna 11a",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 68,
+"code": "AL016SBE",
+"street": "ul. Małobądzka 2",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 69,
+"code": "AL014SBE",
+"street": "ul. Piastowska 29",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 70,
+"code": "AL013SBE",
+"street": "Śmigielskiego 11 C",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 71,
+"code": "AL011SBE",
+"street": "Żwirki i Wigury 5a",
+"city": "Będzin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 72,
+"code": "AL003SRC",
+"street": "Raciborska 28",
+"city": "Chałupki",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 73,
+"code": "AL009SBL",
+"street": "Śląska 78",
+"city": "Chełm Śląski",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 74,
+"code": "AL011SH1",
+"street": "Armii Krajowej 89",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 75,
+"code": "AL029SH1",
+"street": "Armii Krajowej 9a",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 76,
+"code": "AL026SH1",
+"street": "Astrów 14",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 77,
+"code": "AL013SH1",
+"street": "Bolesława Chrobrego 13",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 78,
+"code": "AL033SH1",
+"street": "Chałupki 13-15",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 79,
+"code": "AL020SH1",
+"street": "dr Andrzeja Mielęckiego 6",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 80,
+"code": "AL007SH1",
+"street": "Graniczna 15",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 81,
+"code": "AL003SH1",
+"street": "Graniczna 3",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 82,
+"code": "AL016SH1",
+"street": "Graniczna 92",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 83,
+"code": "AL010SH1",
+"street": "Jubileuszowa 3",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 84,
+"code": "AL009SH2",
+"street": "Kaliny 77",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 85,
+"code": "AL024SH1",
+"street": "Klonowa 1",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 86,
+"code": "AL019SH1",
+"street": "Kościuszki 63",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 87,
+"code": "AL027SH1",
+"street": "Lelewela 6",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 88,
+"code": "AL022SH1",
+"street": "Mazurska 1",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 89,
+"code": "AL030SH1",
+"street": "Piotra Niedurnego 1",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 90,
+"code": "AL017SH1",
+"street": "plac Powstańców Śląskich 1",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 91,
+"code": "AL028SH1",
+"street": "Pudlerska 9",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 92,
+"code": "AL001SH1",
+"street": "Ratuszowa 5",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 93,
+"code": "AL015SH1",
+"street": "Ryszki 57A",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 94,
+"code": "AL012SH1",
+"street": "Siemianowicka 157",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 95,
+"code": "AL008SH1",
+"street": "Składowa 2",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 96,
+"code": "AL032SH1",
+"street": "Strzelców Bytomskich 28",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 97,
+"code": "AL005SH1",
+"street": "Szpitalna i 16-go Lipca",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 98,
+"code": "AL025SH1",
+"street": "Volkmara Meitzena 2",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 99,
+"code": "AL002SH1",
+"street": "Wojska Polskiego 10",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 100,
+"code": "AL014SH1",
+"street": "Wolności 73",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 101,
+"code": "AL006SH1",
+"street": "Wróblewskiego 10",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 102,
+"code": "AL021SH1",
+"street": "Śląska 1",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 103,
+"code": "AL031SH1",
+"street": "Św. Piotra 14",
+"city": "Chorzów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 104,
+"code": "AL014SGL",
+"street": "Szkolna 31",
+"city": "Chudów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 105,
+"code": "AL002SCI",
+"street": "Kamienna 1",
+"city": "Cieszyn",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 106,
+"code": "AL004SCI",
+"street": "Kossak-Szatkowskiej 2",
+"city": "Cieszyn",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 107,
+"code": "AL001SCI",
+"street": "Moniuszki 20",
+"city": "Cieszyn",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 108,
+"code": "AL003SCI",
+"street": "Żwirki i Wigury 10a",
+"city": "Cieszyn",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 109,
+"code": "AL024SBE",
+"street": "Czysta 1",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 110,
+"code": "AL010SBE",
+"street": "Grodziecka 2B",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 111,
+"code": "AL021SBE",
+"street": "Katowicka 125",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 112,
+"code": "AL001SBE",
+"street": "Nowopogońska 215",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 113,
+"code": "AL004SBE",
+"street": "Nowopogońska 227",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 114,
+"code": "AL003SBE",
+"street": "Rynek 2",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 115,
+"code": "AL007SBE",
+"street": "Spacerowa 4",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 116,
+"code": "AL015SBE",
+"street": "ul. Bedzińska 10",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 117,
+"code": "AL018SBE",
+"street": "ul. Dehnelów 41",
+"city": "Czeladź",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 118,
+"code": "AL064SBE",
+"street": "Pocztowa 48",
+"city": "Dąbie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 119,
+"code": "AL021SD1",
+"street": "11 listopada 32",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 120,
+"code": "AL030SD1",
+"street": "11 listopada 8",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 121,
+"code": "AL011SD1",
+"street": "2006 sierpnia 1",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 122,
+"code": "AL009SD1",
+"street": "Adamieckiego 9A",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 123,
+"code": "AL024SD1",
+"street": "aleja Józefa Piłsudskiego 30",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 124,
+"code": "AL023SD1",
+"street": "aleja Józefa Piłsudskiego 32",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 125,
+"code": "AL002SD1",
+"street": "Armii Krajowej 7c",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 126,
+"code": "AL013SD1",
+"street": "Broniewskiego 35",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 127,
+"code": "AL003SD1",
+"street": "Chopina 29",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 128,
+"code": "AL019SD1",
+"street": "Chopina 68",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 129,
+"code": "AL006SD1",
+"street": "Gołonoska 19a",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 130,
+"code": "AL028SD1",
+"street": "Jaworowa 3",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 131,
+"code": "AL005SBE",
+"street": "Józefa Cieszkowskiego 7a",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 132,
+"code": "AL017SD1",
+"street": "Kasprzaka 14",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 133,
+"code": "AL020SD1",
+"street": "Kasprzaka 44a",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 134,
+"code": "AL005SD1",
+"street": "Korczaka 1-3",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 135,
+"code": "AL004SD1",
+"street": "Kostki - Napierskiego 1",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 136,
+"code": "AL031SD1",
+"street": "Kościuszki 31",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 137,
+"code": "AL022SD1",
+"street": "Ludowa 14",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 138,
+"code": "AL007SD1",
+"street": "Marcina Kasprzaka 46a",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 139,
+"code": "AL008SD1",
+"street": "Mireckiego 54",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 140,
+"code": "AL018SD1",
+"street": "Morcinka 6",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 141,
+"code": "AL012SD1",
+"street": "Oddziału AK Ordona 304",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 142,
+"code": "AL027SD1",
+"street": "Piłsudskiego 87",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 143,
+"code": "AL014SD1",
+"street": "Reymonta 29",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 144,
+"code": "AL025SD1",
+"street": "Stefana Okrzei 3",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 145,
+"code": "AL010SD1",
+"street": "Szosowa 5",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 146,
+"code": "AL001SD1",
+"street": "Topolowa 48",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 147,
+"code": "AL015SD2",
+"street": "Wojska Polskiego 3",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 148,
+"code": "AL029SD1",
+"street": "Wyszyńskiego 6",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 149,
+"code": "AL026SD1",
+"street": "Włodzimierza Majakowskiego 46",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 150,
+"code": "AL016SD2",
+"street": "Zwycięstwa 95",
+"city": "Dąbrowa Górnicza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 151,
+"code": "AL005SCI",
+"street": "Katowicka 8",
+"city": "Dębowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 152,
+"code": "AL020SGL",
+"street": "Księdza Roboty 69",
+"city": "Gierałtowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 153,
+"code": "AL009SPS",
+"street": "Korfantego 27",
+"city": "Gilowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 154,
+"code": "AL027SG1",
+"street": "Aleja Jana Nowaka-Jeziorańskiego 1",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 155,
+"code": "AL002SG1",
+"street": "Czajki 32f",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 156,
+"code": "AL012SG1",
+"street": "Czajki 5",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 157,
+"code": "AL011SG1",
+"street": "Dąbrowskiego 57",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 158,
+"code": "AL025SG1",
+"street": "Emilii Plater 2",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 159,
+"code": "AL028SG1",
+"street": "gen. Władysława Andersa 15",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 160,
+"code": "AL039SG1",
+"street": "Helska 3",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 161,
+"code": "AL026SG1",
+"street": "Jana Kasprowicza 1",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 162,
+"code": "AL009SG1",
+"street": "Jasna 15",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 163,
+"code": "AL018SG1",
+"street": "Jedności 18",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 164,
+"code": "AL045SG1",
+"street": "Jesienna 15",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 165,
+"code": "AL006SG1",
+"street": "Jowisza 4A",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 166,
+"code": "AL014SG1",
+"street": "Kielecka 9",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 167,
+"code": "AL041SG1",
+"street": "Konarskiego 25",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 168,
+"code": "AL001SGL",
+"street": "Kopernika 66",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 169,
+"code": "AL029SG1",
+"street": "Kosmonautów 55",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 170,
+"code": "AL024SG1",
+"street": "Kozielska 111",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 171,
+"code": "AL007SG1",
+"street": "Kozielska 6",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 172,
+"code": "AL049SG1",
+"street": "Krucza 5",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 173,
+"code": "AL017SG1",
+"street": "Oskara Kolberga 41",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 174,
+"code": "AL031SG1",
+"street": "Paderewskiego 16",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 175,
+"code": "AL030SG1",
+"street": "Paderewskiego 51",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 176,
+"code": "AL001SG1",
+"street": "Paderewskiego 56",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 177,
+"code": "AL043SG1",
+"street": "Perłowa 1",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 178,
+"code": "AL044SG1",
+"street": "Przedwiośnie 4A",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 179,
+"code": "AL035SG1",
+"street": "Ratowników Górniczych 6",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 180,
+"code": "AL005SG1",
+"street": "Rybnicka 11K",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 181,
+"code": "AL047SG1",
+"street": "Spółdzielcza 16",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 182,
+"code": "AL008SG1",
+"street": "Strzelców Bytomskich 8a",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 183,
+"code": "AL033SG1",
+"street": "Sztabu Powstańczego 58",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 184,
+"code": "AL015SG1",
+"street": "Tarnogórska 14",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 185,
+"code": "AL046SG1",
+"street": "Tarnogórska 66A",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 186,
+"code": "AL016SG1",
+"street": "TOMASZA EDISONA 2/ ŁABĘDZKA 22",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 187,
+"code": "AL032SG1",
+"street": "Toszecka 34A",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 188,
+"code": "AL003SG1",
+"street": "Toszecka 7E",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 189,
+"code": "AL020SG1",
+"street": "ul. Beskidzka 22",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 190,
+"code": "AL023SG1",
+"street": "ul. Czwartaków 13",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 191,
+"code": "AL019SG1",
+"street": "ul. Dworcowa 44",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 192,
+"code": "AL034SG1",
+"street": "ul. Gomułki 1 / Rubinowa 1",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 193,
+"code": "BEZ-KODU-193",
+"street": "ul. Marzanki 21",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": true
+},
+{
+"lp": 194,
+"code": "AL021SG1",
+"street": "ul. Żurawia 3",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 195,
+"code": "AL037SG1",
+"street": "Władysława Łokietka 9",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 196,
+"code": "AL036SG1",
+"street": "Zygmuntowska 62",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 197,
+"code": "AL010SG1",
+"street": "Żwirki i Wigury 62",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 198,
+"code": "AL013SG1",
+"street": "Żwirki i Wigury 68",
+"city": "Gliwice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 199,
+"code": "AL003SJZ",
+"street": "Cieszyńska 116a",
+"city": "Jastrzębie-Zdrój",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 200,
+"code": "AL002SJZ",
+"street": "Mazowiecka 2",
+"city": "Jastrzębie-Zdrój",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 201,
+"code": "AL001SJZ",
+"street": "Mazurska 8",
+"city": "Jastrzębie-Zdrój",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 202,
+"code": "AL004SJZ",
+"street": "Podhalańska 9",
+"city": "Jastrzębie-Zdrój",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 203,
+"code": "AL005SJZ",
+"street": "Rostków 9",
+"city": "Jastrzębie-Zdrój",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 204,
+"code": "AL022SJ1",
+"street": "Aleja Piłsudskiego 27c",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 205,
+"code": "AL017SJ1",
+"street": "aleja Piłsudskiego 72",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 206,
+"code": "AL013SJ1",
+"street": "aleja Tysiąclecia 1",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 207,
+"code": "AL008SJ1",
+"street": "Chropaczówka 130",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 208,
+"code": "AL020SJ1",
+"street": "Fryderyka Chopina 67",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 209,
+"code": "AL019SJ1",
+"street": "Grunwaldzka 10",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 210,
+"code": "AL023SJ1",
+"street": "Grunwaldzka 182a",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 211,
+"code": "AL001SJ1",
+"street": "Grunwaldzka 204",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 212,
+"code": "AL010SJ1",
+"street": "Jagiellońska 5a",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 213,
+"code": "AL003SJ1",
+"street": "Katowicka 31B",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 214,
+"code": "AL006SJ2",
+"street": "Katowicka 47",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 215,
+"code": "AL007SJ1",
+"street": "Matejki 25A",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 216,
+"code": "AL021SJ1",
+"street": "Moniuszki 7",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 217,
+"code": "AL016SJ1",
+"street": "Mostowa 1",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 218,
+"code": "AL002SJ1",
+"street": "plac Górników 5A",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 219,
+"code": "AL014SJ1",
+"street": "Szczakowska 2b",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 220,
+"code": "AL009SJ1",
+"street": "Tetmajera 39",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 221,
+"code": "AL012SJ1",
+"street": "ul. Św. M. Kolbe 1",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 222,
+"code": "AL011SJ1",
+"street": "Wesoła 12",
+"city": "Jaworzno",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 223,
+"code": "AL021STA",
+"street": "Ks. Rogowskiego 1",
+"city": "Kalety",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 224,
+"code": "AL003SBI",
+"street": "Krzywolaków 3",
+"city": "Kaniów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 225,
+"code": "AL103SK1",
+"street": "1 Maja 108a",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 226,
+"code": "AL047SK1",
+"street": "Adama 12",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 227,
+"code": "AL013SK1",
+"street": "Agnieszki 13",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 228,
+"code": "AL093SK1",
+"street": "Armii Krajowej 188",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 229,
+"code": "AL085SK1",
+"street": "Armii Krajowej 223",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 230,
+"code": "AL033SK2",
+"street": "Armii Krajowej 3",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 231,
+"code": "AL099SK1",
+"street": "Bażantów 35-37",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 232,
+"code": "AL035SK1",
+"street": "Blachnickiego 9",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 233,
+"code": "AL090SK1",
+"street": "Brynowska 64",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 234,
+"code": "AL098SK1",
+"street": "Bukszpanowa 7a",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 235,
+"code": "AL017SK1",
+"street": "Bytkowska 55",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 236,
+"code": "AL088SK1",
+"street": "Dziewięciu z Wujka 2d",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 237,
+"code": "AL095SK1",
+"street": "Dębowa 60",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 238,
+"code": "AL061SK1",
+"street": "Fabryczna 5a",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 239,
+"code": "AL029SK2",
+"street": "Gawronów 20",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 240,
+"code": "AL052SK1",
+"street": "Generała Zygmunta Waltera-Jankego 86",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 241,
+"code": "AL030SK2",
+"street": "Generała Zygmunta Waltera-Jankego 96",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 242,
+"code": "AL094SK1",
+"street": "Gliwicka 118",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 243,
+"code": "AL091SK1",
+"street": "Gliwicka 160",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 244,
+"code": "AL076SK1",
+"street": "Grodowa 1",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 245,
+"code": "AL002SK1",
+"street": "Henryka Dąbrowskiego 8",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 246,
+"code": "AL031SK2",
+"street": "Józefowska 108",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 247,
+"code": "AL008SK1",
+"street": "Józefowska 22",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 248,
+"code": "AL045SK1",
+"street": "Józefowska 87",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 249,
+"code": "AL065SK1",
+"street": "Karliczka 29",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 250,
+"code": "AL046SK1",
+"street": "Karliczka 3a",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 251,
+"code": "AL005SK1",
+"street": "Kasztanowa 2",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 252,
+"code": "AL040SK1",
+"street": "Kijowska 52 A",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 253,
+"code": "AL078SK1",
+"street": "Kijowska 71",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 254,
+"code": "AL039SK1",
+"street": "Kossutha 9",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 255,
+"code": "AL032SK2",
+"street": "Kostki-Napierskiego 36",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 256,
+"code": "AL084SK1",
+"street": "Kotlarza 12",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 257,
+"code": "AL086SK1",
+"street": "Krahelskiej 6",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 258,
+"code": "AL107SK1",
+"street": "Kulika 2-5",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 259,
+"code": "AL087SK1",
+"street": "Kępowa 22",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 260,
+"code": "AL082SK1",
+"street": "Le Ronda 69",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 261,
+"code": "AL043SK1",
+"street": "Lelków 3",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 262,
+"code": "AL015SK1",
+"street": "Leopolda 15",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 263,
+"code": "AL092SK1",
+"street": "Migdałowców 2",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 264,
+"code": "AL023SK1",
+"street": "Misjonarzy Oblatów 27",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 265,
+"code": "AL036SK1",
+"street": "Miła 15",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 266,
+"code": "AL024SK1",
+"street": "Modrzewiowa 30a",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 267,
+"code": "AL007SK1",
+"street": "Motyli 2",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 268,
+"code": "AL049SK1",
+"street": "Mysłowicka 26",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 269,
+"code": "AL057SK1",
+"street": "Obroki 77",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 270,
+"code": "AL034SK1",
+"street": "Paderewskiego 30",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 271,
+"code": "AL089SK1",
+"street": "Pogodna 8",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 272,
+"code": "AL009SK1",
+"street": "Pułaskiego 20",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 273,
+"code": "AL081SK1",
+"street": "Radockiego 251",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 274,
+"code": "AL016SK1",
+"street": "Rolna 30",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 275,
+"code": "AL097SK1",
+"street": "Roździeńskiego 98",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 276,
+"code": "AL006SK1",
+"street": "Rzeszótki 13",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 277,
+"code": "AL022SK1",
+"street": "Sikorskiego 16",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 278,
+"code": "AL100SK1",
+"street": "Sobieskiego 23",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 279,
+"code": "AL077SK1",
+"street": "Sokolska 66",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 280,
+"code": "AL021SK1",
+"street": "Sowińskiego 5a",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 281,
+"code": "AL083SK1",
+"street": "Sołtysia 2",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 282,
+"code": "AL060SK1",
+"street": "Szarych Szeregów 28",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 283,
+"code": "AL074SK1",
+"street": "Szebesty 2",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 284,
+"code": "AL026SK1",
+"street": "Szewska 11",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 285,
+"code": "AL102SK1",
+"street": "Szopienicka 8",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 286,
+"code": "AL079SK1",
+"street": "Szronowa 1/3",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 287,
+"code": "AL004SK1",
+"street": "Szybowcowa 21",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 288,
+"code": "AL038SK1",
+"street": "Słoneczna 74",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 289,
+"code": "AL055SK1",
+"street": "Tadeusza Boya Żeleńskiego 83A",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 290,
+"code": "AL096SK1",
+"street": "Tunelowa 18",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 291,
+"code": "AL053SK1",
+"street": "Tylna 12",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 292,
+"code": "AL041SK1",
+"street": "Tysiąclecia 101",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 293,
+"code": "AL066SK1",
+"street": "Tysiąclecia 29",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 294,
+"code": "AL037SK1",
+"street": "Tysiąclecia 80",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 295,
+"code": "AL042SK1",
+"street": "ul. Le Ronda 13",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 296,
+"code": "AL071SK1",
+"street": "ul. Oswobodzenia 66",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 297,
+"code": "AL080SK1",
+"street": "ul. Wojciecha 57",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 298,
+"code": "AL014SK1",
+"street": "ul. Ściegiennego 94a",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 299,
+"code": "AL112SK1",
+"street": "Uniczowska 39",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 300,
+"code": "AL106SK1",
+"street": "Ułańska 8",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 301,
+"code": "AL050SK1",
+"street": "Wajdy 5",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 302,
+"code": "AL104SK1",
+"street": "Wincentego Pola 14",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 303,
+"code": "AL101SK1",
+"street": "Wiosny Ludów 39b",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 304,
+"code": "AL059SK1",
+"street": "Witosa 19c",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 305,
+"code": "AL011SK1",
+"street": "Witosa 3 c",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 306,
+"code": "AL064SK1",
+"street": "Witosa 9C",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 307,
+"code": "AL048SK1",
+"street": "Wojciecha 1",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 308,
+"code": "AL027SK1",
+"street": "Wojciecha Korfantego 138",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 309,
+"code": "AL051SK1",
+"street": "Wrocławska 11",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 310,
+"code": "AL028SK1",
+"street": "Wrocławska 54",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 311,
+"code": "AL073SK1",
+"street": "Zadole 12",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 312,
+"code": "AL010SK1",
+"street": "Zadole 31",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 313,
+"code": "AL075SK1",
+"street": "Zawiszy Czarnego 7a",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 314,
+"code": "AL044SK1",
+"street": "Łabędzia 6",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 315,
+"code": "AL012SK1",
+"street": "Łączna 12",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 316,
+"code": "AL063SK1",
+"street": "Łętowskiego 34i",
+"city": "Katowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 317,
+"code": "AL002SGL",
+"street": "1 maja 74",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 318,
+"code": "AL007SGL",
+"street": "Jana Kilińskiego 4",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 319,
+"code": "AL004SGL",
+"street": "Księdza Alojzego Koziełka 8",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 320,
+"code": "AL015SGL",
+"street": "Lotników 22",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 321,
+"code": "AL009SGL",
+"street": "Mieszka I 8",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 322,
+"code": "AL016SGL",
+"street": "Niepodległości 20",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 323,
+"code": "AL013SGL",
+"street": "Sobieskiego 6b",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 324,
+"code": "AL005SGL",
+"street": "Stefana Batorego 1",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 325,
+"code": "AL012SGL",
+"street": "Szpitalna 3",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 326,
+"code": "AL003SGL",
+"street": "Szpitalna 37",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 327,
+"code": "AL042SG1",
+"street": "Thomasa Woodrowa Wilsona 10",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 328,
+"code": "AL006SGL",
+"street": "Wincentego Witosa 10",
+"city": "Knurów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 329,
+"code": "AL003SPS",
+"street": "Kobiórska 1A",
+"city": "Kobiór",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 330,
+"code": "AL006OPO",
+"street": "Kolejowa 2a",
+"city": "Komprachcice",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 331,
+"code": "AL003SLU",
+"street": "Wawrzyńca 1a",
+"city": "Koszęcin",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 332,
+"code": "AL002SMY",
+"street": "Woźnicka 107",
+"city": "Koziegłowy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 333,
+"code": "AL009SCI",
+"street": "Jagiellońska 32",
+"city": "Kończyce Małe",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 334,
+"code": "AL001OKR",
+"street": "Prudnicka 14",
+"city": "Krapkowice",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 335,
+"code": "AL003SBL",
+"street": "Hołdunowska 61",
+"city": "Lędziny",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 336,
+"code": "AL002SBL",
+"street": "Jana Christiana Ruberga 4",
+"city": "Lędziny",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 337,
+"code": "AL001SBL",
+"street": "Lędzińska 1",
+"city": "Lędziny",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 338,
+"code": "AL016SBL",
+"street": "Lędzińska 145",
+"city": "Lędziny",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 339,
+"code": "AL004SBL",
+"street": "Pokoju 61",
+"city": "Lędziny",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 340,
+"code": "AL024SMI",
+"street": "Gliwicka 104",
+"city": "Mikołów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 341,
+"code": "AL003SMI",
+"street": "Krzywa 1",
+"city": "Mikołów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 342,
+"code": "AL001SMI",
+"street": "Okrzei 20",
+"city": "Mikołów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 343,
+"code": "AL007SM1",
+"street": "11-listopada 3",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 344,
+"code": "AL005SM1",
+"street": "aleja Spacerowa 2a",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 345,
+"code": "AL015SM1",
+"street": "Bończyka 80",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 346,
+"code": "AL010SM1",
+"street": "Fików 5",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 347,
+"code": "AL006SM1",
+"street": "Hlonda 2",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 348,
+"code": "AL011SM1",
+"street": "Konopnickiej 42",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 349,
+"code": "AL013SM1",
+"street": "Kwiatowa 26",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 350,
+"code": "AL016SM1",
+"street": "Moniuszki 25",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 351,
+"code": "AL004SM1",
+"street": "Polskiego Czerwonego Krzyża 108",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 352,
+"code": "AL001SM1",
+"street": "Robotnicza 2",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 353,
+"code": "AL020SM1",
+"street": "ul. Armii Krajowej 38",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 354,
+"code": "AL018SM1",
+"street": "ul. Brzęczkowicka 2",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 355,
+"code": "AL008SM1",
+"street": "ul. Chrzanowska 1",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 356,
+"code": "AL014SM1",
+"street": "Wielka Skotnica 10 D",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 357,
+"code": "AL012SM1",
+"street": "Wielka Skotnica 23",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 358,
+"code": "AL003SM1",
+"street": "Wielka Skotnica 6",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 359,
+"code": "AL002SM1",
+"street": "Wojciecha Korfantego 15B",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 360,
+"code": "AL022SM1",
+"street": "Wojska Polskiego 3",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 361,
+"code": "AL009SM1",
+"street": "Ziętka 67",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 362,
+"code": "AL019SM1",
+"street": "Świętojańska 2a",
+"city": "Mysłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 363,
+"code": "AL005SZA",
+"street": "Dąbrowska 4b",
+"city": "Niegowonice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 364,
+"code": "AL002SRC",
+"street": "Jana Pawła II 28",
+"city": "Nędza",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 365,
+"code": "AL003OP1",
+"street": "Bielska 13",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 366,
+"code": "AL008OP1",
+"street": "Dambonia 167",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 367,
+"code": "AL009OP1",
+"street": "Dambonia 25",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 368,
+"code": "AL020OP1",
+"street": "Dworcowa 1a",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 369,
+"code": "AL001OP1",
+"street": "Krakowska 41a",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 370,
+"code": "BEZ-KODU-370",
+"street": "Luboszycka 11",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": true
+},
+{
+"lp": 371,
+"code": "AL002OP1",
+"street": "Niemodlińska 26",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 372,
+"code": "AL007OP1",
+"street": "Niemodlińska 63",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 373,
+"code": "AL012OP1",
+"street": "Ozimska 181",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 374,
+"code": "AL015OP1",
+"street": "Poświatowskiej 3",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 375,
+"code": "AL018OP1",
+"street": "Wilsona 56",
+"city": "Opole",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 376,
+"code": "AL014STA",
+"street": "Bytomska 27e",
+"city": "Orzech",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 377,
+"code": "AL007SMI",
+"street": "Katowicka 3",
+"city": "Orzesze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 378,
+"code": "AL006SMI",
+"street": "Mikołowska 144",
+"city": "Orzesze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 379,
+"code": "AL001OPO",
+"street": "Korczaka 3",
+"city": "Ozimek",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 380,
+"code": "AL017SGL",
+"street": "Dworska 2A",
+"city": "Paniówki",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 381,
+"code": "BEZ-KODU-381",
+"street": "Bytomska 54",
+"city": "Piekary Śląskie",
+"region": "śląskie",
+"missing_code": true
+},
+{
+"lp": 382,
+"code": "AL006SPI",
+"street": "Bytomska 83",
+"city": "Piekary Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 383,
+"code": "AL008SPI",
+"street": "Cicha 23",
+"city": "Piekary Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 384,
+"code": "AL003SPI",
+"street": "Damrota 3c",
+"city": "Piekary Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 385,
+"code": "AL005SPI",
+"street": "Jana Pawła II 65",
+"city": "Piekary Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 386,
+"code": "AL012STA",
+"street": "Oświęcimska 45",
+"city": "Piekary Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 387,
+"code": "AL007SPI",
+"street": "Prymasa Stefana Wyszyńskiego 25",
+"city": "Piekary Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 388,
+"code": "AL006SCI",
+"street": "Katowicka 9",
+"city": "Pogwizdów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 389,
+"code": "AL002SZA",
+"street": "Wojska Polskiego 30",
+"city": "Poręba",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 390,
+"code": "AL026SBE",
+"street": "Zwycięstwa 29a",
+"city": "Psary",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 391,
+"code": "AL001SPS",
+"street": "Bielska 26",
+"city": "Pszczyna",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 392,
+"code": "AL002SPS",
+"street": "Kościuszki 2",
+"city": "Pszczyna",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 393,
+"code": "AL008SGL",
+"street": "Plac Kopernika 1",
+"city": "Pyskowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 394,
+"code": "AL010SGL",
+"street": "Wojska Polskiego 10",
+"city": "Pyskowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 395,
+"code": "AL022SGL",
+"street": "Wojska Polskiego 42",
+"city": "Pyskowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 396,
+"code": "AL011SGL",
+"street": "Wyszyńskiego 27",
+"city": "Pyskowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 397,
+"code": "AL001STA",
+"street": "Artura 12A",
+"city": "Radzionków",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 398,
+"code": "AL004STA",
+"street": "Knosały 117",
+"city": "Radzionków",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 399,
+"code": "AL003STA",
+"street": "Unii Europejskiej 4",
+"city": "Radzionków",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 400,
+"code": "AL002STA",
+"street": "Śródmiejska 7",
+"city": "Radzionków",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 401,
+"code": "AL028SBE",
+"street": "Kościuszki 222 (Stacja Paliw)",
+"city": "Rogoźnik",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 402,
+"code": "AL001SRS",
+"street": "1 maja 35",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 403,
+"code": "AL041SRS",
+"street": "1 Maja 56A",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 404,
+"code": "AL008SRS",
+"street": "1 maja 73",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 405,
+"code": "AL028SRS",
+"street": "Antoniego Zielińskiego 10",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 406,
+"code": "AL025SRS",
+"street": "Cypriana Kamila Norwida 26",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 407,
+"code": "AL024SRS",
+"street": "Cypriana Kamila Norwida 8",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 408,
+"code": "AL032SRS",
+"street": "Energetyków 1D",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 409,
+"code": "AL043SRS",
+"street": "Fiołków 4C",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 410,
+"code": "AL045SRS",
+"street": "Grzegorza Fitelberga 12",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 411,
+"code": "AL042SRS",
+"street": "Gwarecka 19",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 412,
+"code": "AL011SRS",
+"street": "Górnośląska 16",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 413,
+"code": "AL018SRS",
+"street": "Górnośląska 45",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 414,
+"code": "AL033SRS",
+"street": "Główna 20D",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 415,
+"code": "AL022SRS",
+"street": "Heleny Modrzejewskiej 1D",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 416,
+"code": "AL040SRS",
+"street": "Ignacego Paderewskiego 3",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 417,
+"code": "AL031SRS",
+"street": "Janasa 9a",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 418,
+"code": "AL029SRS",
+"street": "Karola Goduli 25C",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 419,
+"code": "AL012SRS",
+"street": "Katowicka 3",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 420,
+"code": "AL021SRS",
+"street": "Kolista 7",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 421,
+"code": "AL030SRS",
+"street": "Księdza Augustyna Potyki 18A",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 422,
+"code": "AL006SRS",
+"street": "Księdza Józefa Niedzieli 25",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 423,
+"code": "AL010SRS",
+"street": "Księdza Niedzieli 44",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 424,
+"code": "AL046SRS",
+"street": "Kędzierzyńska 12",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 425,
+"code": "AL002SRS",
+"street": "Kłodnicka 73",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 426,
+"code": "AL019SRS",
+"street": "Narcyzów 11",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 427,
+"code": "AL036SRS",
+"street": "Nowy Świat 10",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 428,
+"code": "AL020SRS",
+"street": "Obrońców Westerplatte 20",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 429,
+"code": "AL003SRS",
+"street": "Obrońców Westerplatte 36",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 430,
+"code": "AL004SRS",
+"street": "Oświęcimska 140",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 431,
+"code": "AL023SRS",
+"street": "Piotra Niedurnego 38C",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 432,
+"code": "AL013SRS",
+"street": "Planty Antoniego Kowalskiego 1",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 433,
+"code": "AL038SRS",
+"street": "Podlas 26",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 434,
+"code": "AL026SRS",
+"street": "Przedszkolna 1B",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 435,
+"code": "AL007SRS",
+"street": "Radoszowska 163",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 436,
+"code": "AL009SRS",
+"street": "Rybnicka 5",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 437,
+"code": "AL035SRS",
+"street": "Równoległa 1",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 438,
+"code": "AL039SRS",
+"street": "Solidarności 10",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 439,
+"code": "AL044SRS",
+"street": "Sztygarska 9",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 440,
+"code": "AL017SRS",
+"street": "ul. Borowa 8",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 441,
+"code": "AL015SRS",
+"street": "ul. Franciszka Wilka 4",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 442,
+"code": "AL016SRS",
+"street": "UL. Paderewskiego 19",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 443,
+"code": "AL027SRS",
+"street": "Wolności 20",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 444,
+"code": "AL037SRS",
+"street": "Wolności 90",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 445,
+"code": "AL005SRS",
+"street": "Wyzwolenia 78",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 446,
+"code": "AL034SRS",
+"street": "Xawerego Dunikowskiego 8",
+"city": "Ruda Śląska",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 447,
+"code": "AL046SR1",
+"street": "Alojzego Szewczyka 49",
+"city": "Rybnik",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 448,
+"code": "AL051SR1",
+"street": "Józefa Rymera 5",
+"city": "Rybnik",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 449,
+"code": "AL008SR1",
+"street": "Konarskiego 76",
+"city": "Rybnik",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 450,
+"code": "AL007SR1",
+"street": "Patriotów 23",
+"city": "Rybnik",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 451,
+"code": "AL006SI1",
+"street": "Bańgowska 23",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 452,
+"code": "AL012SI1",
+"street": "Bohaterów Westerplatte 29A",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 453,
+"code": "AL003SI1",
+"street": "Elizy Orzeszkowej 24",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 454,
+"code": "AL002SI1",
+"street": "Elizy Orzeszkowej 5",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 455,
+"code": "AL017SI1",
+"street": "Jagiełły 35d",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 456,
+"code": "AL018SI1",
+"street": "Jana Pawła II 12",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 457,
+"code": "AL007SI1",
+"street": "Kapicy 10D",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 458,
+"code": "AL008SI1",
+"street": "Kapicy 8",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 459,
+"code": "AL010SI1",
+"street": "Niepodległości 23",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 460,
+"code": "AL005SI1",
+"street": "Oświęcimska 4",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 461,
+"code": "AL011SI1",
+"street": "Powstańców 34",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 462,
+"code": "AL015SI1",
+"street": "ul. Fitznerów 2",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 463,
+"code": "BEZ-KODU-463",
+"street": "ul. Mysłowicka 1",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": true
+},
+{
+"lp": 464,
+"code": "AL004SI1",
+"street": "Witolda Budryka 1",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 465,
+"code": "AL013SI1",
+"street": "Władysława Jagiełły 4",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 466,
+"code": "AL009SI2",
+"street": "Śląska 15",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 467,
+"code": "AL001SI1",
+"street": "Żeromskiego 5",
+"city": "Siemianowice Śląskie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 468,
+"code": "AL027SBE",
+"street": "2003 maja 8",
+"city": "Siewierz",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 469,
+"code": "AL017SCI",
+"street": "Zawiśle 3",
+"city": "Skoczów",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 470,
+"code": "AL001SO1",
+"street": "11 listopada 0197",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 471,
+"code": "AL002SO1",
+"street": "11 listopada 171/A",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 472,
+"code": "AL038SO1",
+"street": "Aleja Mireckiego 23",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 473,
+"code": "AL049SO1",
+"street": "Baczyńskiego 12",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 474,
+"code": "AL058SO1",
+"street": "Baczyńskiego 74",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 475,
+"code": "AL006SO1",
+"street": "Bohaterów Monte Cassino 44",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 476,
+"code": "AL015SO1",
+"street": "Bohaterów Monte Cassino 50",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 477,
+"code": "BEZ-KODU-477",
+"street": "Braci Mieroszewskich 2K",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": true
+},
+{
+"lp": 478,
+"code": "AL040SO1",
+"street": "Braci Mieroszewskich 52",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 479,
+"code": "AL035SO1",
+"street": "Czeladzka 47",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 480,
+"code": "AL034SO1",
+"street": "Dekerta 20",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 481,
+"code": "AL052SO1",
+"street": "Dmowskiego 24",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 482,
+"code": "AL027SO1",
+"street": "Grota-Roweckiego 37",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 483,
+"code": "AL018SO1",
+"street": "Gwiezdna 16",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 484,
+"code": "AL014SO1",
+"street": "Gwiezdna 4E",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 485,
+"code": "AL021SO1",
+"street": "Hallera 1",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 486,
+"code": "AL053SO1",
+"street": "Hallera pawilon Lotto",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 487,
+"code": "AL019SO1",
+"street": "Jagiellońska 6a",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 488,
+"code": "AL036SO1",
+"street": "Kalinowa 71",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 489,
+"code": "AL012SO1",
+"street": "Kielecka 68",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 490,
+"code": "AL004SO1",
+"street": "Kisielewskiego 6",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 491,
+"code": "AL005SO1",
+"street": "Kisielewskiego 9A",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 492,
+"code": "AL060SO1",
+"street": "Klimontowska 8",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 493,
+"code": "AL037SO1",
+"street": "Konstytucji 3A",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 494,
+"code": "AL039SO1",
+"street": "Kopalniana 2A",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 495,
+"code": "AL008SO1",
+"street": "Koszalińska 19",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 496,
+"code": "AL010SO1",
+"street": "Koszalińska 1B",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 497,
+"code": "AL048SO1",
+"street": "Kukułek 48",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 498,
+"code": "AL029SO1",
+"street": "Lenartowicza 25",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 499,
+"code": "AL009SO1",
+"street": "Lubelska 4",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 500,
+"code": "AL057SO1",
+"street": "Mazowiecka 22",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 501,
+"code": "AL051SO1",
+"street": "Narutowicza 55",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 502,
+"code": "AL056SO1",
+"street": "Norwida 3",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 503,
+"code": "AL025SO1",
+"street": "Orla 30",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 504,
+"code": "AL050SO1",
+"street": "Partyzantów 2",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 505,
+"code": "AL030SO1",
+"street": "Piękna 2",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 506,
+"code": "AL024SO1",
+"street": "Podjazdowa 8A",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 507,
+"code": "AL032SO1",
+"street": "Przejazd",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 508,
+"code": "AL059SO1",
+"street": "Przyjaciół Żołnierza 10",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 509,
+"code": "AL013SO1",
+"street": "Radomska 2",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 510,
+"code": "AL061SO1",
+"street": "Staropogońska 56",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 511,
+"code": "AL045SO1",
+"street": "Sucha 4",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 512,
+"code": "AL054SO1",
+"street": "Szybowa 29a",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 513,
+"code": "AL028SO1",
+"street": "Teatralna 9",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 514,
+"code": "AL041SO1",
+"street": "Tetmajera 10",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 515,
+"code": "AL046SO1",
+"street": "ul. Grota Roweckiego 20A",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 516,
+"code": "AL044SO1",
+"street": "ul. Główna 17B",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 517,
+"code": "AL043SO1",
+"street": "ul. Moniuszki 26",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 518,
+"code": "AL016SO1",
+"street": "Wagowa 40",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 519,
+"code": "AL017SO1",
+"street": "Wagowa 54",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 520,
+"code": "AL023SO1",
+"street": "Wawel 10",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 521,
+"code": "AL022SO1",
+"street": "Wincentego Pola 15",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 522,
+"code": "AL033SO1",
+"street": "Wolności 22",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 523,
+"code": "AL011SO1",
+"street": "Zapolskiej 10B",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 524,
+"code": "AL026SO1",
+"street": "Zaruskiego 3B",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 525,
+"code": "AL047SO1",
+"street": "Łazienna 2",
+"city": "Sosnowiec",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 526,
+"code": "AL001OST",
+"street": "Marka Prawego 24D",
+"city": "Strzelce Opolskie",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 527,
+"code": "AL002OST",
+"street": "Wyszyńskiego 8b",
+"city": "Strzelce Opolskie",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 528,
+"code": "AL025SBE",
+"street": "Obrońców Westerplatte 1",
+"city": "Sławków",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 529,
+"code": "AL009STA",
+"street": "aleja Kwiatów K-14",
+"city": "Tarnowskie Góry",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 530,
+"code": "AL010STA",
+"street": "Batorego 30",
+"city": "Tarnowskie Góry",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 531,
+"code": "AL022STA",
+"street": "Morcinka 26",
+"city": "Tarnowskie Góry",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 532,
+"code": "AL005STA",
+"street": "Opatowicka 58",
+"city": "Tarnowskie Góry",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 533,
+"code": "AL006STA",
+"street": "Saperów 4",
+"city": "Tarnowskie Góry",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 534,
+"code": "AL008STA",
+"street": "Wincentego Janasa 9A",
+"city": "Tarnowskie Góry",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 535,
+"code": "AL005OPO",
+"street": "Opolska 52",
+"city": "Turawa",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 536,
+"code": "AL021ST1",
+"street": "al. Niepodległości 188",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 537,
+"code": "AL018ST1",
+"street": "Al.Marszałka J.Piłsudskiego 36",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 538,
+"code": "AL008ST1",
+"street": "Aleja Jana Pawła II 28",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 539,
+"code": "AL013ST1",
+"street": "Begonii 10",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 540,
+"code": "AL024ST1",
+"street": "Boczna 6",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 541,
+"code": "AL009ST1",
+"street": "Borowa 128",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 542,
+"code": "AL023ST1",
+"street": "Dmowskiego 2-4",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 543,
+"code": "AL011ST1",
+"street": "Dołowa 3",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 544,
+"code": "AL030ST1",
+"street": "Harcerska 9",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 545,
+"code": "AL007ST1",
+"street": "Józefa Piłsudskiego 76",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 546,
+"code": "AL026ST1",
+"street": "Karola Darwina 25",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 547,
+"code": "AL019ST1",
+"street": "Katowicka 71",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 548,
+"code": "AL027ST1",
+"street": "Legionów Polskich 4",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 549,
+"code": "AL025ST1",
+"street": "Parkowa 9",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 550,
+"code": "AL029ST1",
+"street": "Plac Korfantego 1",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 551,
+"code": "AL012ST1",
+"street": "Poziomkowa 37",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 552,
+"code": "AL015ST1",
+"street": "Rodzeństwa Krzyżowskich 8",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 553,
+"code": "AL028ST1",
+"street": "Stoczniowców 70 44",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 554,
+"code": "AL017ST1",
+"street": "Tetmajera 30",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 555,
+"code": "AL016ST1",
+"street": "Tołstoja 13",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 556,
+"code": "AL020ST1",
+"street": "Uczniowska 7",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 557,
+"code": "AL005ST1",
+"street": "Zaręby 26a",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 558,
+"code": "AL002ST1",
+"street": "Zelwerowicza 38",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 559,
+"code": "AL014ST1",
+"street": "Żorska 61",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 560,
+"code": "AL022ST1",
+"street": "Żwakowska 15",
+"city": "Tychy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 561,
+"code": "AL013STA",
+"street": "Zwycięstwa 3",
+"city": "Tąpkowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 562,
+"code": "AL008SCI",
+"street": "Daszyńskiego 26",
+"city": "Ustroń",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 563,
+"code": "AL002SBE",
+"street": "Jana III Sobieskiego 294",
+"city": "Wojkowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 564,
+"code": "AL002SLU",
+"street": "Powstańców 6",
+"city": "Woźniki",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 565,
+"code": "AL015SZ1",
+"street": "3 maja 85",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 566,
+"code": "AL033SZ1",
+"street": "Adama Kawika 5",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 567,
+"code": "AL002SZ1",
+"street": "Agrestowa 1a",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 568,
+"code": "AL010SZ1",
+"street": "Armii Krajowej 13",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 569,
+"code": "AL012SZ1",
+"street": "Budowlana 34",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 570,
+"code": "AL027SZ1",
+"street": "Cisowa 7D",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 571,
+"code": "AL037SZ1",
+"street": "dr. Bolesława Różańskiego 1",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 572,
+"code": "AL007SZ1",
+"street": "Długa 28",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 573,
+"code": "AL025SZ1",
+"street": "Franciszkańska 22",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 574,
+"code": "AL036SZ1",
+"street": "Fryderyka Chopina 28",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 575,
+"code": "AL038SZ1",
+"street": "Gen. Charlesa de Gaulle'a 75",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 576,
+"code": "AL018SZ1",
+"street": "Grunwaldzka 15",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 577,
+"code": "AL031SZ1",
+"street": "Jałowcowa 1B",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 578,
+"code": "AL035SZ1",
+"street": "Jordana 81",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 579,
+"code": "AL016SZ1",
+"street": "Juliusza Słowackiego 2",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 580,
+"code": "AL014SZ1",
+"street": "Józefa Wajzera 21",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 581,
+"code": "AL017SZ1",
+"street": "Karola Hermisza 8D",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 582,
+"code": "AL030SZ1",
+"street": "Keplera 2",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 583,
+"code": "AL029SZ1",
+"street": "Konstantego Ciołkowskiego 6",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 584,
+"code": "AL001SZ1",
+"street": "Korczoka 72-74",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 585,
+"code": "AL011SZ1",
+"street": "Kowalska 14",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 586,
+"code": "AL034SZ1",
+"street": "Księdza Pawła Janika 20",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 587,
+"code": "AL019SZ1",
+"street": "Legnicka 31",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 588,
+"code": "AL026SZ1",
+"street": "Leona Wyczółkowskiego 11",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 589,
+"code": "AL013SZ1",
+"street": "Obrońców Westerplatte 2A",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 590,
+"code": "AL009SZ1",
+"street": "Pośpiecha 20",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 591,
+"code": "AL008SZ1",
+"street": "Sobieskiego 6",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 592,
+"code": "AL005SZ1",
+"street": "Sportowa 6",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 593,
+"code": "AL032SZ1",
+"street": "Struzika 8B",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 594,
+"code": "AL022SZ1",
+"street": "ul. Bytomska 29",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 595,
+"code": "AL020SZ1",
+"street": "ul. Jordana 61A",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 596,
+"code": "AL021SZ1",
+"street": "ul. Krakowska 5",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 597,
+"code": "AL023SZ1",
+"street": "ul. Wolności 317",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 598,
+"code": "AL003SZ1",
+"street": "Wolności 118",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 599,
+"code": "AL028SZ1",
+"street": "Wolności 282c",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 600,
+"code": "AL004SZ1",
+"street": "Ślęczka 8",
+"city": "Zabrze",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 601,
+"code": "AL004SZA",
+"street": "Filaretów 4",
+"city": "Zawiercie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 602,
+"code": "AL001SZA",
+"street": "Leśna 10",
+"city": "Zawiercie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 603,
+"code": "AL014SZA",
+"street": "Obrońców Poczty Gdańskiej 35a",
+"city": "Zawiercie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 604,
+"code": "AL010SZA",
+"street": "Wschodnia 5b",
+"city": "Zawiercie",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 605,
+"code": "AL019STA",
+"street": "Wolności 109A",
+"city": "Zbrosławice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 606,
+"code": "AL002OKR",
+"street": "Fabryczna 27",
+"city": "Zdzieszowice",
+"region": "opolskie",
+"missing_code": false
+},
+{
+"lp": 607,
+"code": "AL002SMI",
+"street": "Ogrodowa 32",
+"city": "Łaziska Górne",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 608,
+"code": "AL004SMI",
+"street": "Wyrska 8",
+"city": "Łaziska Górne",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 609,
+"code": "AL007SZA",
+"street": "Targowa 8",
+"city": "Łazy",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 610,
+"code": "AL001SRB",
+"street": "Rybnicka 11",
+"city": "Świerklany",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 611,
+"code": "AL003SW1",
+"street": "Bieszczadzka 4",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 612,
+"code": "AL005SW1",
+"street": "Biskupa Teodora Kubiny 9",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 613,
+"code": "AL010SW1",
+"street": "Bytomska 39",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 614,
+"code": "AL006SW1",
+"street": "Chorzowska 19",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 615,
+"code": "AL011SW1",
+"street": "Karpacka 2",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 616,
+"code": "AL004SW2",
+"street": "Katowicka 31C",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 617,
+"code": "AL012SW1",
+"street": "Krasickiego 43",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 618,
+"code": "AL002SW1",
+"street": "Szkolna 8",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 619,
+"code": "AL009SW1",
+"street": "ul. Barlickiego 34",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 620,
+"code": "AL007SW1",
+"street": "Wojska Polskiego 39A",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 621,
+"code": "AL001SW1",
+"street": "Łagiewnicka 6",
+"city": "Świętochłowice",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 622,
+"code": "AL012SZO",
+"street": "Główna 85",
+"city": "Żory",
+"region": "śląskie",
+"missing_code": false
+},
+{
+"lp": 623,
+"code": "AL001SZO",
+"street": "Osiedle Księcia Władysława 25",
+"city": "Żory",
+"region": "śląskie",
+"missing_code": false
+}
+]

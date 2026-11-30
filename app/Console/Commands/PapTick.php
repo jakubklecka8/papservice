@@ -63,9 +63,9 @@ class PapTick extends Command
 
             // souřadnice provozovnám bez polohy (OpenStreetMap, max. 1 dotaz/s)
             if (! Cache::has('pap:geocode:recent')) {
-                Cache::put('pap:geocode:recent', true, 280);
+                Cache::put('pap:geocode:recent', true, 110);
                 try {
-                    app(Geocoder::class)->batch(5);
+                    app(Geocoder::class)->batch(10);
                 } catch (Throwable $e) {
                     report($e);
                 }
