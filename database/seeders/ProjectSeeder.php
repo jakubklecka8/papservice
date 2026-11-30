@@ -13,8 +13,8 @@ class ProjectSeeder extends Seeder
         $projects = [
             ['code' => 'ZAS', 'name' => 'Zásilkovna', 'service_types' => ['servis', 'profilaxe'], 'countries' => ['CZ', 'PL'],
                 'end_customers' => [['code' => 'ZAS', 'name' => 'Zásilkovna', 'countries' => ['CZ', 'PL']]]],
-            ['code' => 'ALG', 'name' => 'Allegro', 'service_types' => ['servis', 'udrzba'], 'countries' => ['PL', 'CZ'],
-                'end_customers' => [['code' => 'ALG', 'name' => 'Allegro', 'countries' => ['PL', 'CZ']]]],
+            ['code' => 'ALG', 'name' => 'Allegro PL', 'service_types' => ['servis', 'udrzba'], 'countries' => ['PL', 'CZ'],
+                'end_customers' => [['code' => 'ALG', 'name' => 'Allegro PL', 'countries' => ['PL', 'CZ']]]],
             ['code' => 'M4B', 'name' => 'M4B', 'protocol_template' => 'm4b', 'service_types' => ['servis', 'instalace'], 'countries' => ['CZ', 'PL', 'DE'],
                 'end_customers' => [
                     ['code' => 'AMREST', 'name' => 'KFC · SBX · BK AmRest', 'countries' => ['CZ', 'DE']],
