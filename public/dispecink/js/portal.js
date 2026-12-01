@@ -291,6 +291,8 @@ function stepsHtml(steps) {
 }
 
 // ---- AI doporučení k závadě
+Object.assign(T.cs, { netError: 'Nepodařilo se spojit se serverem – zkontroluj signál a zkus to znovu.', netErrorWrite: 'Spojení se serverem se přerušilo. Uložení možná proběhlo – obnov stránku a zkontroluj to, než to zkusíš znovu.' });
+Object.assign(T.pl, { netError: 'Brak połączenia z serwerem – sprawdź zasięg i spróbuj ponownie.', netErrorWrite: 'Połączenie z serwerem zostało przerwane. Zapis mógł się udać – odśwież stronę i sprawdź, zanim spróbujesz ponownie.' });
 Object.assign(T.cs, { aiAdvice: 'Doporučení AI', aiRun: '🤖 Vyhodnotit závadu', aiRerun: '↻ Znovu', aiWorking: 'AI prochází závadu, historii a návody…', aiCauses: 'Pravděpodobné příčiny', aiSteps: 'Postup', aiParts: 'Díly s sebou', aiInstr: 'Návody', aiSimilar: 'Podobné zakázky', aiQuestions: 'Zeptat se zákazníka', aiLik: { high: 'vysoká', medium: 'střední', low: 'nízká' }, aiBased: { instructions: 'podle návodů', history: 'podle historie', general: 'obecné znalosti', mixed: 'návody + historie' }, aiStats: 'podklady: {h} zakázek na provozovně, {s} podobných, {i} návodů', aiHint: 'AI projde popis, zařízení, historii provozovny, podobné vyřešené zakázky a návody a navrhne postup.' });
 Object.assign(T.pl, { aiAdvice: 'Rekomendacja AI', aiRun: '🤖 Oceń usterkę', aiRerun: '↻ Ponownie', aiWorking: 'AI analizuje usterkę, historię i instrukcje…', aiCauses: 'Prawdopodobne przyczyny', aiSteps: 'Procedura', aiParts: 'Części do zabrania', aiInstr: 'Instrukcje', aiSimilar: 'Podobne zlecenia', aiQuestions: 'Zapytać klienta', aiLik: { high: 'wysokie', medium: 'średnie', low: 'niskie' }, aiBased: { instructions: 'wg instrukcji', history: 'wg historii', general: 'wiedza ogólna', mixed: 'instrukcje + historia' }, aiStats: 'dane: {h} zleceń w lokalizacji, {s} podobnych, {i} instrukcji', aiHint: 'AI przeanalizuje opis, urządzenie, historię lokalizacji, podobne zlecenia i instrukcje oraz zaproponuje procedurę.' });
 function adviceHtml(a) {
@@ -327,7 +329,17 @@ async function api(method, path, body, { raw = false } = {}) {
   let payload;
   if (body !== undefined) { headers['Content-Type'] = 'application/json'; payload = JSON.stringify(body); }
 
-  const res = await fetch('/api/v1' + path, { method, headers, body: payload, cache: 'no-store' });
+  let res;
+  for (let attempt = 0; ; attempt++) {
+    try {
+      res = await fetch('/api/v1' + path, { method, headers, body: payload, cache: 'no-store' });
+      break;
+    } catch {
+      // výpadek spojení (Safari: „Load failed“): čtení zkusí znovu samo, zápis ne – mohl už projít
+      if (method === 'GET' && attempt < 2) { await new Promise((r) => setTimeout(r, 800 * (attempt + 1))); continue; }
+      throw new ApiError(0, { message: method === 'GET' ? t('netError') : t('netErrorWrite') });
+    }
+  }
   if (res.status === 401 && path !== '/auth/login') { logout(true); throw new ApiError(401, {}); }
   if (raw && res.ok) return res;
   const text = await res.text();
